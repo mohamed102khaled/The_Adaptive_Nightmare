@@ -1,0 +1,18 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.20.0
+2 info using node@v26.13.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:M:\the_nightmare\frontend\.npmrc
+5 silly config load:file:C:\Users\ASUS\.npmrc
+6 silly config load:file:C:\Users\ASUS\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm run build
+8 verbose argv "run" "build"
+9 verbose logfile logs-max:10 dir:M:\the_nightmare\.cache\npm\_logs\2026-12-09T00_45_38_069Z-
+10 verbose logfile M:\the_nightmare\.cache\npm\_logs\2026-12-09T00_45_38_069Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd M:\the_nightmare\frontend
+13 verbose os Windows_NT 10.0.26300
+14 verbose node v26.13.1
+15 verbose npm  v11.20.0
+16 verbose exit 1
+17 verbose code 1
